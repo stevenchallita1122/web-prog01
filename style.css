@@ -12,3 +12,34 @@ body{
 img{
     max-width: 100%;
 }
+
+header, footer{
+    background-color: #1d3557;
+    color: #ffffff;
+    padding: 1rem;
+    text-align: center;
+}
+
+main{
+    padding: 1rem;
+}
+
+main > section > div{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+article{
+    flex: 1 1 300px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 0.75rem;
+}
+
+article h3, article span{
+    display: block;
+    padding: 0 0.75rem;
+}
