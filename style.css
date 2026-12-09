@@ -1,45 +1,51 @@
-*{
+/* general rules */
+* {
     margin: 0;
     padding: 0;
 }
 
-body{
-    background-color: #ffffff;
-    color: rgb(0, 0, 0);
+body {
+    background-color: rgb(209, 209, 209);
+    color: rgb(33, 33, 33);
     font-family: 'Roboto', sans-serif;
 }
 
-img{
+img {
     max-width: 100%;
 }
 
-header, footer{
-    background-color: #1d3557;
-    color: #ffffff;
-    padding: 1rem;
+/* class selectors */
+.home-header {
     text-align: center;
+    padding: 20px 0;
+    border-bottom: 2px solid #df2e2e;
+    margin-bottom: 30px;
 }
 
-main{
-    padding: 1rem;
-}
-
-main > section > div{
+.filter-container {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;
-    margin-top: 1rem;
+    justify-content: center;
+    gap: 20px;
 }
 
-article{
-    flex: 1 1 300px;
-    border: 1px solid #dddddd;
-    border-radius: 8px;
-    overflow: hidden;
-    padding-bottom: 0.75rem;
+.card {
+    max-width: 320px;
+    position: relative;
 }
 
-article h3, article span{
-    display: block;
-    padding: 0 0.75rem;
+.card-title {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 14px;
+}
+
+.card-tag {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    color: white;
+    font-size: 14px;
 }
